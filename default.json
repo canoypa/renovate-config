@@ -4,12 +4,15 @@
     "config:recommended",
     ":semanticCommitTypeAll(chore)",
     "security:minimumReleaseAgeNpm",
-    ":maintainLockFilesWeekly",
     ":configMigration",
     "docker:pinDigests"
   ],
   "labels": ["dependencies"],
   "minimumReleaseAge": "3 days",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
-  "minimumReleaseAgePackageManagerSync": true
+  "minimumReleaseAgePackageManagerSync": true,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "extends": ["schedule:daily"]
+  }
 }
