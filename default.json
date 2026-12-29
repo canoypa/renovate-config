@@ -4,6 +4,7 @@
     "config:recommended",
     ":semanticCommitTypeAll(chore)",
     "security:minimumReleaseAgeNpm",
+    ":maintainLockFilesWeekly",
     ":configMigration",
     "docker:pinDigests"
   ],
@@ -11,8 +12,11 @@
   "minimumReleaseAge": "3 days",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
   "minimumReleaseAgePackageManagerSync": true,
-  "lockFileMaintenance": {
-    "enabled": true,
-    "extends": ["schedule:daily"]
+  "npm": {
+    "lockFileMaintenance": {
+      "extends": ["schedule:daily"],
+      "branchTopic": "npm-lock-file-maintenance",
+      "commitMessageSuffix": "(npm)"
+    }
   }
 }
