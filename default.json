@@ -11,12 +11,5 @@
   "labels": ["dependencies"],
   "minimumReleaseAge": "3 days",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
-  "minimumReleaseAgePackageManagerSync": true,
-  "npm": {
-    "lockFileMaintenance": {
-      "extends": ["schedule:daily"],
-      "branchTopic": "npm-lock-file-maintenance",
-      "commitMessageSuffix": "(npm)"
-    }
-  }
+  "minimumReleaseAgePackageManagerSync": true
 }
